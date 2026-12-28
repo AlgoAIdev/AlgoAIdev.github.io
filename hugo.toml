@@ -1,17 +1,17 @@
 baseURL = "https://www.algoai.dev/"
 languageCode = "en-us"
-title = "AlgoAI - AI Research & Development"
+title = "AlgoAI"
 
 [services]
   [services.googleAnalytics]
     id = "G-W08D868LZZ"
 
 [params]
-  description = "NYC-based AI research and engineering company specializing in Natural Language Processing, Speech Analysis, and Conversational AI. PhD expertise in NLP, Social Intelligence, and Multimodal Machine Learning."
+  description = "AlgoAI is a New York City AI research and consulting company specializing in language, speech and conversational AI."
   author = "AlgoAI"
   email = "admin@algoai.dev"
   location = "New York City"
-  tagline = "Turning AI Concepts Into Reality"
+  tagline = "Turning AI research into solutions for your business"
 
 [menu]
   [[menu.main]]
