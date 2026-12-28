@@ -5,56 +5,70 @@
     <canvas id="particle-ring"></canvas>
   </div>
   <div class="hero-content">
-    <h1 class="hero-logo">algoai.dev</h1>
-    <p class="tagline">Turning AI Concepts Into Reality</p>
-    <p>NYC-based AI research and consulting. We specialize in NLP, Conversational AI, and Speech Processing.</p>
+    <div class="ring-core">
+      <p class="hero-logo" aria-hidden="true">algoai.dev</p>
+      <h1>{{ .Site.Params.tagline }}</h1>
+    </div>
+    <p class="intro">We're a New York research and consulting company specializing in language, speech and conversational AI.</p>
     <div class="hero-cta">
-      <a href="/services/" class="btn btn-primary">Our Services</a>
-      <a href="/contact/" class="btn btn-secondary">Get in Touch</a>
+      <a href="/contact/" class="btn btn-primary">Get in touch</a>
+      <a href="#services" class="btn btn-secondary">Our services</a>
     </div>
   </div>
 </section>
 
 <!-- Services Overview -->
-<section class="section">
+<section class="section" id="services">
   <div class="container">
     <div class="section-header">
-      <span class="tagline">What We Do</span>
-      <h2>Research-Driven AI Engineering</h2>
+      <span class="tagline">What we do</span>
+      <h2>Research-driven AI engineering</h2>
       <p>From fundamental research to production systems, we build AI that understands language.</p>
     </div>
     <div class="services-home-grid">
-      <div class="service-card animate-on-scroll">
+      <a href="/services/#nlp" class="service-card animate-on-scroll">
         <div class="card-icon-wrapper">
           <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
         </div>
-        <h3>NLP Research</h3>
-        <p>Hedge detection, information extraction, and understanding the subtle signals in how people express certainty and doubt.</p>
-      </div>
-      <div class="service-card animate-on-scroll stagger-1">
+        <div>
+          <h3>NLP research</h3>
+          <p>Hedge detection, information extraction, and understanding the subtle signals in how people express certainty and doubt.</p>
+        </div>
+        <span class="card-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <a href="/services/#conversational" class="service-card animate-on-scroll stagger-1">
         <div class="card-icon-wrapper">
           <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
         </div>
-        <h3>Conversational AI</h3>
-        <p>Domain-specific chatbots and virtual assistants that handle complex interactions in regulated industries.</p>
-      </div>
-      <div class="service-card animate-on-scroll stagger-2">
+        <div>
+          <h3>Conversational AI</h3>
+          <p>Domain-specific chatbots and virtual assistants that handle complex interactions in regulated industries.</p>
+        </div>
+        <span class="card-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <a href="/services/#speech" class="service-card animate-on-scroll stagger-2">
         <div class="card-icon-wrapper">
           <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="23"></line><line x1="8" y1="23" x2="16" y2="23"></line></svg>
         </div>
-        <h3>Speech & Multimodal</h3>
-        <p>Combining acoustic features with text and metadata for speaker analysis and multimodal classification.</p>
-      </div>
-      <div class="service-card animate-on-scroll stagger-3">
+        <div>
+          <h3>Speech and multimodal AI</h3>
+          <p>Combining acoustic features with text and metadata for speaker analysis and multimodal classification.</p>
+        </div>
+        <span class="card-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <a href="/services/#social" class="service-card animate-on-scroll stagger-3">
         <div class="card-icon-wrapper">
           <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
         </div>
-        <h3>Social Intelligence</h3>
-        <p>Influence prediction, network analysis, and understanding how ideas propagate through communities.</p>
-      </div>
+        <div>
+          <h3>Social intelligence</h3>
+          <p>Influence prediction, network analysis, and understanding how ideas propagate through communities.</p>
+        </div>
+        <span class="card-arrow" aria-hidden="true">&rarr;</span>
+      </a>
     </div>
     <div class="text-center mt-4">
-      <a href="/services/" class="btn btn-ghost">View All Services &rarr;</a>
+      <a href="/services/" class="btn btn-ghost">View all services &rarr;</a>
     </div>
   </div>
 </section>
@@ -64,58 +78,52 @@
   <div class="container">
     <div class="section-header">
       <span class="tagline">Featured</span>
-      <h2>Our Work</h2>
-      <p>From research publications to production systems</p>
+      <h2>Our work</h2>
+      <p>From research publications to production systems.</p>
     </div>
     <div class="card-grid">
-      <div class="project-card animate-on-scroll">
-        <div class="project-image">
-          <span>Tactika</span>
-        </div>
+      <a href="/projects/#tactika" class="project-card animate-on-scroll">
+        <div class="project-image"><img src="/images/projects/tactika.svg" alt="" width="800" height="360" loading="lazy"></div>
         <div class="project-card-content">
-          <span class="project-status">Active</span>
+          <span class="project-status">Private beta</span>
           <h3>Tactika.ai</h3>
-          <p>AI-powered project management that transforms how teams plan, collaborate, and deliver through intelligent automation.</p>
+          <p>A personal AI life coach assistant. It helps you manage daily tasks, make a realistic plan and keep track of your progress.</p>
           <div class="project-tags">
-            <span class="project-tag">AI Task Prioritization</span>
-            <span class="project-tag">Smart Scheduling</span>
-            <span class="project-tag">Team Analytics</span>
+            <span class="project-tag">AI coaching</span>
+            <span class="project-tag">Daily planning</span>
+            <span class="project-tag">Progress tracking</span>
           </div>
         </div>
-      </div>
-      <div class="project-card animate-on-scroll stagger-1">
-        <div class="project-image">
-          <svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
-        </div>
+      </a>
+      <a href="/projects/#uncertainty" class="project-card animate-on-scroll stagger-1">
+        <div class="project-image"><img src="/images/projects/uncertainty.svg" alt="" width="800" height="360" loading="lazy"></div>
         <div class="project-card-content">
           <span class="project-status">Research</span>
-          <h3>Uncertainty in Language</h3>
+          <h3>Uncertainty in language</h3>
           <p>Research on detecting hedging and uncertainty in text, critical in medicine, finance, and engineering.</p>
           <div class="project-tags">
-            <span class="project-tag">Hedge Detection</span>
-            <span class="project-tag">POS Tagging</span>
-            <span class="project-tag">Joint Models</span>
+            <span class="project-tag">Hedge detection</span>
+            <span class="project-tag">POS tagging</span>
+            <span class="project-tag">Joint models</span>
           </div>
         </div>
-      </div>
-      <div class="project-card animate-on-scroll stagger-2">
-        <div class="project-image">
-          <svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
-        </div>
+      </a>
+      <a href="/projects/#conversation" class="project-card animate-on-scroll stagger-2">
+        <div class="project-image"><img src="/images/projects/conversation.svg" alt="" width="800" height="360" loading="lazy"></div>
         <div class="project-card-content">
           <span class="project-status">Industry</span>
-          <h3>Enterprise Conversational AI</h3>
+          <h3>Enterprise conversational AI</h3>
           <p>Production-grade conversational AI systems for regulated industries with enterprise compliance.</p>
           <div class="project-tags">
             <span class="project-tag">Banking LLMs</span>
-            <span class="project-tag">Domain Expertise</span>
+            <span class="project-tag">Domain expertise</span>
             <span class="project-tag">Compliance</span>
           </div>
         </div>
-      </div>
+      </a>
     </div>
     <div class="text-center mt-4">
-      <a href="/projects/" class="btn btn-ghost">View All Projects &rarr;</a>
+      <a href="/projects/" class="btn btn-ghost">View all projects &rarr;</a>
     </div>
   </div>
 </section>
@@ -123,9 +131,9 @@
 <!-- CTA Section -->
 <section class="section cta-section text-center">
   <div class="container">
-    <h2>Ready to Build Something Remarkable?</h2>
-    <p>Whether you need research expertise, production engineering, or both, we'd like to hear about your challenge.</p>
-    <a href="/contact/" class="btn btn-primary">Start a Conversation</a>
+    <h2>Tell us what you're working on</h2>
+    <p>Whether you need research expertise, production engineering or both, we'd like to hear about it. We typically respond within 24 hours.</p>
+    <a href="mailto:{{ .Site.Params.email }}" class="btn btn-primary btn-email">{{ .Site.Params.email }}</a>
   </div>
 </section>
 
@@ -133,99 +141,94 @@
 <script>
 (function() {
   const canvas = document.getElementById('particle-ring');
-  if (!canvas) return;
-
   const ctx = canvas.getContext('2d');
-  let particles = [];
-  let animationId;
+  const hero = canvas.closest('.hero');
+  const core = hero.querySelector('.ring-core');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const phone = matchMedia('(max-width: 768px)');
+  let width, height, centerX, centerY, ringRadius;
+  let mouseX = -1e4, mouseY = -1e4;
 
-  // Resize canvas
+  // Concentric rings; radius is a fraction of ringRadius
+  const particles = [];
+  [
+    { radius: 0.84,  count: 130, size: 1.7, speed: 0.0003,   opacity: 0.85 },
+    { radius: 0.885, count: 110, size: 2.1, speed: -0.0004,  opacity: 0.65 },
+    { radius: 0.93,  count: 170, size: 1.5, speed: 0.0002,   opacity: 0.95 },
+    { radius: 0.975, count: 120, size: 1.8, speed: -0.00025, opacity: 0.55 },
+    { radius: 1.03,  count: 110, size: 1.2, speed: 0.00035,  opacity: 0.4 }
+  ].forEach(ring => {
+    for (let i = 0; i < ring.count; i++) {
+      particles.push({
+        angle: (i / ring.count) * Math.PI * 2,
+        radius: ring.radius + (Math.random() - 0.5) * 0.045,
+        size: ring.size + Math.random() * 0.9,
+        speed: ring.speed * (0.8 + Math.random() * 0.4),
+        opacity: ring.opacity * (0.6 + Math.random() * 0.4),
+        pulse: Math.random() * Math.PI * 2,
+        dx: 0,
+        dy: 0
+      });
+    }
+  });
+
+  // Draw at screen resolution. On phones the ring surrounds the name; elsewhere, all the hero text.
   function resize() {
-    const container = canvas.parentElement;
-    const size = Math.min(container.offsetWidth, container.offsetHeight, 800);
-    canvas.width = size;
-    canvas.height = size;
-    initParticles();
+    const ratio = Math.min(2, window.devicePixelRatio || 1);
+    const heroBox = hero.getBoundingClientRect();
+    const coreBox = core.getBoundingClientRect();
+    width = heroBox.width;
+    height = heroBox.height;
+    canvas.width = width * ratio;
+    canvas.height = height * ratio;
+    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    centerX = width / 2;
+    centerY = phone.matches ? coreBox.top - heroBox.top + coreBox.height / 2 : height / 2;
+    ringRadius = phone.matches ? Math.min(width * 0.43, 190) : Math.min(height * 0.462, width * 0.44, 480);
+    if (still) draw(0);
   }
 
-  // Create particles arranged in concentric rings
-  function initParticles() {
-    particles = [];
-    const centerX = canvas.width / 2;
-    const centerY = canvas.height / 2;
-    const baseRadius = Math.min(canvas.width, canvas.height) * 0.35;
+  function draw(time) {
+    ctx.clearRect(0, 0, width, height);
+    particles.forEach(p => {
+      if (!still) p.angle += p.speed;
+      const x = centerX + Math.cos(p.angle) * p.radius * ringRadius;
+      const y = centerY + Math.sin(p.angle) * p.radius * ringRadius;
 
-    // Multiple rings with different properties
-    const rings = [
-      { radius: baseRadius * 0.85, count: 120, size: 2, speed: 0.0003, opacity: 0.8 },
-      { radius: baseRadius * 0.92, count: 90, size: 2.5, speed: -0.0004, opacity: 0.6 },
-      { radius: baseRadius * 1.0, count: 150, size: 1.8, speed: 0.0002, opacity: 0.9 },
-      { radius: baseRadius * 1.08, count: 100, size: 2.2, speed: -0.00025, opacity: 0.5 },
-      { radius: baseRadius * 1.15, count: 80, size: 1.5, speed: 0.00035, opacity: 0.4 }
-    ];
+      // Ease away from the pointer
+      const awayX = x - mouseX, awayY = y - mouseY;
+      const distance = Math.hypot(awayX, awayY) || 1;
+      const push = distance < 90 ? (1 - distance / 90) * 16 : 0;
+      p.dx += (awayX / distance * push - p.dx) * 0.09;
+      p.dy += (awayY / distance * push - p.dy) * 0.09;
 
-    rings.forEach(ring => {
-      for (let i = 0; i < ring.count; i++) {
-        const angle = (i / ring.count) * Math.PI * 2;
-        // Add some randomness to the radius
-        const radiusOffset = (Math.random() - 0.5) * 15;
-        const particleRadius = ring.radius + radiusOffset;
-
-        particles.push({
-          baseAngle: angle,
-          angle: angle,
-          radius: particleRadius,
-          size: ring.size + Math.random() * 1,
-          speed: ring.speed * (0.8 + Math.random() * 0.4),
-          opacity: ring.opacity * (0.6 + Math.random() * 0.4),
-          pulseOffset: Math.random() * Math.PI * 2
-        });
-      }
-    });
-  }
-
-  // Gold color with variable opacity
-  function getGoldColor(opacity) {
-    return `rgba(201, 169, 98, ${opacity})`;
-  }
-
-  // Animate particles
-  function animate(timestamp) {
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-    const centerX = canvas.width / 2;
-    const centerY = canvas.height / 2;
-
-    particles.forEach(particle => {
-      // Update angle
-      particle.angle += particle.speed;
-
-      // Pulse effect
-      const pulse = Math.sin(timestamp * 0.001 + particle.pulseOffset) * 0.15 + 0.85;
-
-      // Calculate position
-      const x = centerX + Math.cos(particle.angle) * particle.radius;
-      const y = centerY + Math.sin(particle.angle) * particle.radius;
-
-      // Draw particle
+      // A slow highlight travels around the ring
+      const pulse = 0.72 + 0.28 * Math.sin(time * 0.001 + p.pulse);
+      const shine = 0.5 + 0.5 * Math.cos(p.angle - time * 0.00025);
+      ctx.globalAlpha = Math.min(1, p.opacity * pulse * (0.72 + 0.5 * shine));
+      ctx.fillStyle = shine > 0.86 ? '#f0dcae' : '#c9a962';
       ctx.beginPath();
-      ctx.arc(x, y, particle.size * pulse, 0, Math.PI * 2);
-      ctx.fillStyle = getGoldColor(particle.opacity * pulse);
+      ctx.arc(x + p.dx, y + p.dy, p.size * (phone.matches ? 0.72 : 1), 0, Math.PI * 2);
       ctx.fill();
     });
-
-    animationId = requestAnimationFrame(animate);
   }
 
-  // Initialize
   resize();
-  window.addEventListener('resize', resize);
-  animate(0);
+  new ResizeObserver(resize).observe(hero);
+  document.fonts.ready.then(resize);
+  if (still) return;
 
-  // Cleanup on page unload
-  window.addEventListener('beforeunload', () => {
-    cancelAnimationFrame(animationId);
+  hero.addEventListener('pointermove', event => {
+    const box = hero.getBoundingClientRect();
+    mouseX = event.clientX - box.left;
+    mouseY = event.clientY - box.top;
   });
+  hero.addEventListener('pointerleave', () => { mouseX = mouseY = -1e4; });
+
+  (function animate(time) {
+    requestAnimationFrame(animate);
+    if (window.scrollY < height) draw(time || 0);
+  })();
 })();
 </script>
 {{ end }}

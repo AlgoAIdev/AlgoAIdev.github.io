@@ -1,10 +1,12 @@
 {{ define "main" }}
-<div class="container">
-  <section class="section text-center" style="min-height: calc(100vh - 300px); display: flex; flex-direction: column; justify-content: center;">
-    <h1 style="font-size: 6rem; margin-bottom: 1rem; color: var(--color-primary);">404</h1>
-    <h2 style="margin-bottom: 1rem;">Page Not Found</h2>
-    <p style="margin-bottom: 2rem;">The page you're looking for doesn't exist or has been moved.</p>
-    <a href="/" class="btn btn-primary">Back to Home</a>
-  </section>
-</div>
+<section class="section text-center">
+  <div class="container">
+    <div class="section-header">
+      <span class="tagline">404</span>
+      <h1>Page not found</h1>
+      <p>The page you're looking for doesn't exist or has been moved.</p>
+    </div>
+    <a href="/" class="btn btn-primary">Back to home</a>
+  </div>
+</section>
 {{ end }}

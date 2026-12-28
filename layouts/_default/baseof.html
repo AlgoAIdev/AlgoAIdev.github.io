@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="{{ .Site.LanguageCode }}">
+<html lang="{{ .Site.LanguageCode }}" class="no-js">
 <head>
   {{- partial "head.html" . -}}
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   {{- partial "header.html" . -}}
-  <main>
+  <main id="main">
     {{- block "main" . }}{{- end }}
   </main>
   {{- partial "footer.html" . -}}
@@ -21,9 +22,16 @@
     });
 
     // Mobile menu
-    document.querySelector('.mobile-menu-toggle').addEventListener('click', function() {
+    const menuToggle = document.querySelector('.mobile-menu-toggle');
+    menuToggle.addEventListener('click', () => {
       document.querySelector('.nav-menu').classList.toggle('active');
-      this.classList.toggle('active');
+      menuToggle.setAttribute('aria-expanded', menuToggle.classList.toggle('active'));
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && menuToggle.classList.contains('active')) {
+        menuToggle.click();
+        menuToggle.focus();
+      }
     });
 
     // Scroll animations
